@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes>
+    <entry>
+      <string>Description</string>
+      <string>Скидання годин при 24: R_hr = HrT.QB * HrO.QC (достатньо 2 бітів)</string>
+    </entry>
+  </attributes>
+  <visualElements>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>HT1</string>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="100"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>HT0</string>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>HO3</string>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="180"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>HO2</string>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="220"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>HO1</string>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="260"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>HO0</string>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="280" y="140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>R_hr</string>
+        </entry>
+      </elementAttributes>
+      <pos x="440" y="160"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Mod24_Reset_Test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>HT1 HT0 HO3 HO2 HO1 HO0 R_hr
+0 0 0 0 0 0 0
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0
+0 0 0 0 1 1 0
+0 0 0 1 0 0 0
+0 0 0 1 0 1 0
+0 0 0 1 1 0 0
+0 0 0 1 1 1 0
+0 0 1 0 0 0 0
+0 0 1 0 0 1 0
+0 0 1 0 1 0 0
+0 0 1 0 1 1 0
+0 0 1 1 0 0 0
+0 0 1 1 0 1 0
+0 0 1 1 1 0 0
+0 0 1 1 1 1 0
+0 1 0 0 0 0 0
+0 1 0 0 0 1 0
+0 1 0 0 1 0 0
+0 1 0 0 1 1 0
+0 1 0 1 0 0 0
+0 1 0 1 0 1 0
+0 1 0 1 1 0 0
+0 1 0 1 1 1 0
+0 1 1 0 0 0 0
+0 1 1 0 0 1 0
+0 1 1 0 1 0 0
+0 1 1 0 1 1 0
+0 1 1 1 0 0 0
+0 1 1 1 0 1 0
+0 1 1 1 1 0 0
+0 1 1 1 1 1 0
+1 0 0 0 0 0 0
+1 0 0 0 0 1 0
+1 0 0 0 1 0 0
+1 0 0 0 1 1 0
+1 0 0 1 0 0 1
+1 0 0 1 0 1 1
+1 0 0 1 1 0 1
+1 0 0 1 1 1 1
+1 0 1 0 0 0 0
+1 0 1 0 0 1 0
+1 0 1 0 1 0 0
+1 0 1 0 1 1 0
+1 0 1 1 0 0 1
+1 0 1 1 0 1 1
+1 0 1 1 1 0 1
+1 0 1 1 1 1 1
+1 1 0 0 0 0 0
+1 1 0 0 0 1 0
+1 1 0 0 1 0 0
+1 1 0 0 1 1 0
+1 1 0 1 0 0 1
+1 1 0 1 0 1 1
+1 1 0 1 1 0 1
+1 1 0 1 1 1 1
+1 1 1 0 0 0 0
+1 1 1 0 0 1 0
+1 1 1 0 1 0 0
+1 1 1 0 1 1 0
+1 1 1 1 0 0 1
+1 1 1 1 0 1 1
+1 1 1 1 1 0 1
+1 1 1 1 1 1 1</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="280" y="40"/>
+    </visualElement>
+  </visualElements>
+  <wires>
+    <wire>
+      <p1 x="100" y="100"/>
+      <p2 x="200" y="100"/>
+    </wire>
+    <wire>
+      <p1 x="200" y="100"/>
+      <p2 x="200" y="140"/>
+    </wire>
+    <wire>
+      <p1 x="200" y="140"/>
+      <p2 x="280" y="140"/>
+    </wire>
+    <wire>
+      <p1 x="100" y="220"/>
+      <p2 x="200" y="220"/>
+    </wire>
+    <wire>
+      <p1 x="200" y="220"/>
+      <p2 x="200" y="180"/>
+    </wire>
+    <wire>
+      <p1 x="200" y="180"/>
+      <p2 x="280" y="180"/>
+    </wire>
+    <wire>
+      <p1 x="360" y="160"/>
+      <p2 x="440" y="160"/>
+    </wire>
+  </wires>
+  <measurementOrdering/>
+</circuit>
